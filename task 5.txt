@@ -1,0 +1,47 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+   // store item prices
+   float item1 = 12.95;
+   float item2 = 24.95;
+   float item3 = 6.95;
+   float item4 = 14.95;
+   float item5 = 3.95;
+   
+   // calculate subtotal
+   float subtotal = item1 + item2 + item3 + item4 + item5;
+    
+    
+    //calculate total
+    float tax = subtotal*0.06;
+    
+    // calculate total 
+    float total = subtotal + tax;
+    
+    // display everything mentioned below
+    cout << "Price of item 1 : $"<< item1 << endl;
+    cout << "Price of item 2 : $"<< item2 << endl;
+    cout << "Price of item 3 : $"<< item3 << endl;
+    cout << "Price of item 4 : $"<< item4 << endl;
+    cout << "Price of item 5 : $"<< item5 << endl;
+    
+    cout << " subtotal: $ "<< subtotal<< endl;
+    cout << " sales tax (6%) : $ "<< tax << endl;
+    cout << " total : $ "<< total << endl;
+     return 0;
+}
+
+Price of item 1 : $12.95
+Price of item 2 : $24.95
+Price of item 3 : $6.95
+Price of item 4 : $14.95
+Price of item 5 : $3.95
+ subtotal: $ 63.75
+ sales tax (6%) : $ 3.825
+ total : $ 67.575
+
+
+=== Code Execution Successful ===

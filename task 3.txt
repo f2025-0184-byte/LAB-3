@@ -1,0 +1,20 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+
+int main() {
+   int totalseconds = 4564;
+   int minutes = totalseconds / 60; // 76 minutes 
+   int seconds = totalseconds % 60; // 4 seconds
+   cout<< "4564 seconds ="<< endl;
+   cout<< "minutes "<< minutes << endl;
+   cout<< "seconds "<< seconds << endl;
+   return 0;
+}
+
+4564 seconds =
+minutes 76
+seconds 4
+
+
+=== Code Execution Successful ===
